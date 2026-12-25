@@ -6,7 +6,7 @@
 
 A free, ad-free Islamic remembrance app for Android and iOS: Adhkar with their sources, accurate prayer times, Adhan reminders, Qibla and a digital Tasbeeh counter, in Arabic, English and Urdu.
 
-[Get it on Google Play](https://play.google.com/store/apps/details?id=com.muslims.dhikr) · iOS version prepared, awaiting App Store release
+[Get it on Google Play](https://play.google.com/store/apps/details?id=com.muslims.dhikr) · [Download on the App Store](https://apps.apple.com/app/id6841589481)
 
 > Team of three. I was the lead developer and built most of the app. A friend designed the logo and store graphics and another added some functions. I created and managed the Google Play and App Store developer accounts and handled publishing. Source code is private.
 
@@ -26,7 +26,7 @@ A focused app that keeps only what a user needs every day, with no ads and nothi
 - Unit and widget tests for core logic.
 
 ## Result
-Live on Google Play. The iOS version is prepared and awaiting App Store release.
+Live on Google Play and the App Store.
 
 ## Screenshots
 
